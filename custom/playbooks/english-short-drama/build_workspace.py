@@ -552,10 +552,7 @@ def render_html(
       .vignette-layer {{
         z-index: 5;
         pointer-events: none;
-        background:
-          linear-gradient(180deg, color-mix(in srgb, var(--bg) 48%, transparent) 0%, transparent 24%,
-            color-mix(in srgb, var(--bg) 12%, transparent) 58%,
-            color-mix(in srgb, var(--bg) 78%, transparent) 100%);
+        background: transparent;
       }}
       .cover-layer {{
         z-index: 8;
@@ -638,9 +635,9 @@ def render_html(
         bottom: var(--safe-bottom);
         padding: 26px 30px;
         border-radius: 22px;
-        background: color-mix(in srgb, var(--bg) 86%, transparent);
-        border: 1.5px solid color-mix(in srgb, var(--text) 16%, transparent);
-        box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+        background: rgba(18, 17, 25, 0.45);
+        border: none;
+        box-shadow: none;
         opacity: 0;
         visibility: hidden;
         overflow: visible;
@@ -660,13 +657,14 @@ def render_html(
         font-size: 28px;
         font-weight: 700;
         letter-spacing: 0.03em;
+        text-shadow: 0 2px 3px #000, 0 0 8px rgba(0,0,0,.9);
       }}
       .key-phrase-pill {{
         display: inline-block;
         padding: 4px 14px;
         border-radius: 10px;
-        background: var(--primary-a);
-        border: 1.5px solid var(--accent);
+        background: transparent;
+        border: none;
         color: var(--text);
         font-family: var(--font-zh);
         font-size: 28px;
@@ -677,7 +675,8 @@ def render_html(
         font-size: 46px;
         font-weight: 700;
         line-height: 1.32;
-        color: color-mix(in srgb, var(--text) 62%, transparent);
+        color: var(--text);
+        text-shadow: 0 2px 3px #000, 0 0 8px rgba(0,0,0,.9);
         display: flex;
         flex-wrap: wrap;
         column-gap: 12px;
@@ -702,6 +701,7 @@ def render_html(
         font-weight: 400;
         line-height: 1.42;
         color: var(--text);
+        text-shadow: 0 2px 3px #000, 0 0 8px rgba(0,0,0,.9);
       }}
     </style>
   </head>
